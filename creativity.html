@@ -1,0 +1,99 @@
+<!DOCTYPE html> 
+<!-- Carlos Florencio --> 
+<html lang="en"> 
+<head> 
+	<link rel="stylesheet" href="css/styles.css"> 
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>My Goals | Apex Fitness</title> 
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External JavaScript -->
+	<script src="js/script.js" defer></script>
+
+	<link rel="icon" href="favicon.ico">
+</head>
+
+<body> 
+<header> 
+	<div class="logo"> 
+		<img src="images/logo.png" alt="Apex Fitness logo"> 
+	</div>
+
+	<h1>Apex Fitness</h1>
+	<p>Strength &amp; Conditioning</p> 
+
+	<nav> 
+		<ul> 
+			<li><a href="index.html">About</a></li>
+			<li><a href="register.html">Register</a></li>
+			<li><a href="creativity.html" class="active" aria-current="page">My Goals</a></li>
+		</ul>
+        </nav>
+</header>
+
+<main> 
+
+<section>
+	<h2>My Fitness Goals</h2> <!-- Introduces the fitness goal and tracking figure --> 
+	<p>Set personal fitness goals, track your progress, and stay motivated with the Apex Fitness Goal Tracker.</p>
+</section>
+
+<figure>
+	<img src="images/gym-floor.png" alt="Workout area inside Apex Fitness">
+	<figcaption>Build strength, stay consistent, and reach your fitness goals.</figcaption>
+</figure>
+
+<section id="goalTracker">
+	<h2>My Goal Tracker</h2>
+	<p>Choose a fitness goal, enter your target and current progress, then click Update Progress to see how close you are to reaching your goal.</p>
+
+	<form id="goalForm"> <!-- this form is to choose a fitness goal -->
+        	<label for="goalType">Choose a fitness goal:</label>
+        	<select id="goalType" required>
+		<option value="">Select a fitness goal</option>
+                <option value="workouts">Workout sessions</option>
+                <option value="running">Running sessions</option>
+                <option value="pushups">Push-ups</option>
+        	</select>
+
+	        <label for="targetGoal">Target goal:</label>
+        	<input type="number" id="targetGoal" min="1" required>
+
+	        <label for="currentProgress">Current progress:</label>
+	        <input type="number" id="currentProgress" min="0" required>
+
+	        <button type="button" id="updateProgress">Update Progress</button>
+	    </form>
+</section>
+
+<section id="goalResults"> <!-- This section displays the user's progress -->
+	<h2>Your Progress</h2>
+
+	<div class="progressBar">
+        <div id="progressFill"></div>
+    	</div>
+
+    	<p id="progressText">0% complete</p>
+
+    	<p id="motivation">Every workout brings you one step closer to your goal!</p>
+</section>
+
+
+</main> 
+
+<footer> 
+	<p>&copy; 2026 Apex Fitness. All Rights Reserved.</p>
+	<p>Contact us: <a href="mailto:info@apexfitness.com">info@apexfitness.com</a></p>
+	<p>Phone: <a href="tel:7184821742">(718) 482-1742</a></p>
+	<p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></p>
+	<p><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></p>
+	
+</footer> 
+
+</body>
+</html> 

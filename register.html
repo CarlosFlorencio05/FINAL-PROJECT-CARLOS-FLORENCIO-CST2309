@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!-- Carlos Florencio -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Membership Registration | Apex Fitness</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    
+    	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External JavaScript -->
+    <script src="js/script.js" defer></script>
+
+    <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+<!-- Website header and navigation -->
+<header>
+    <div class="logo">
+	<img src="images/logo.png" alt="Apex Fitness logo">
+    </div>
+
+    <h1>Apex Fitness</h1>
+    <p>Strength &amp; Conditioning</p>
+
+    <nav>
+        <ul>
+		<li><a href="index.html">About</a></li>
+		<li><a href="register.html" class="active" aria-current="page">Register</a></li>
+		<li><a href="creativity.html">My Goals</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Registration page introduction -->
+	<section id="registration-intro">
+        <h2>Become a Member</h2>
+        <p>Join Apex Fitness and take the next step toward reaching your fitness goals. Choose a membership plan and complete the registration form below.</p>
+
+	<figure>
+            	<img src="images/gym-floor.png" alt="Workout area inside Apex Fitness">
+            	<figcaption>Start your fitness journey at Apex Fitness.</figcaption>
+        </figure>
+    </section>
+
+	<!-- Membership plans and cancellation policies -->
+    <section id="membership-plans">
+        	<h2>Membership Plans</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Plan</th>
+                    <th scope="col">Monthly Price</th>
+                    <th scope="col">What's Included</th>
+                    <th scope="col">Cancellation Policy</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <th scope="row">Basic</th>
+                    <td>$25</td>
+                    <td>Gym equipment and locker rooms</td>
+                    <td>30-day notice</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Premium</th>
+                    <td>$45</td>
+                    <td>Full gym access and group classes</td>
+                    <td>30-day notice</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Student</th>
+                    <td>$20</td>
+                    <td>Gym equipment and cardio areas</td>
+                    <td>30-day notice</td>
+                </tr>
+
+                <tr>
+                    <th scope="row">Family</th>
+                    <td>$70</td>
+                    <td>Gym access for up to four members</td>
+                    <td>30-day notice</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Membership registration form -->
+    <section id="registration-form">
+        <h2>Membership Registration Form</h2>
+
+        <p>Please complete all required fields. Members must be between 16 and 99 years old.</p>
+
+        <form id="membershipForm" novalidate>
+
+            <!-- Personal information fields -->
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="555-123-4567" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="16" max="99" placeholder="Enter your age" required>
+            </fieldset>
+
+            <!-- Membership selection and fitness preferences -->
+            <fieldset>
+                <legend>Membership Details</legend>
+
+                <label for="membership">Membership Type:</label>
+                <select id="membership" name="membership" required>
+                    <option value="">Select a membership plan</option>
+                    <option value="Basic">Basic</option>
+                    <option value="Premium">Premium</option>
+                    <option value="Student">Student</option>
+                    <option value="Family">Family</option>
+                </select>
+
+                <label for="goals">Fitness Goals:</label>
+                <textarea id="goals" name="goals" rows="4" placeholder="Tell us about your fitness goals..." required></textarea>
+
+                <p>Preferred Workout Time:</p>
+
+                <input type="radio" id="morning" name="workoutTime" value="Morning" required>
+                <label for="morning">Morning</label>
+
+                <input type="radio" id="afternoon" name="workoutTime" value="Afternoon">
+                <label for="afternoon">Afternoon</label>
+
+                <input type="radio" id="evening" name="workoutTime" value="Evening">
+                <label for="evening">Evening</label>
+
+                <label for="startDate">Preferred Membership Start Date:</label>
+                <input type="date" id="startDate" name="startDate" required>
+            </fieldset>
+
+            <!-- Terms and form submission -->
+            <fieldset>
+                <legend>Terms and Conditions</legend>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the Apex Fitness terms and conditions.</label>
+            </fieldset>
+
+            <div id="formErrors" aria-live="polite"></div>
+            <p id="formSuccess" aria-live="polite"></p>
+
+            <button type="submit">Join Now</button>
+
+        </form>
+    </section>
+
+</main> 
+
+<footer>
+	<p>&copy; 2026 Apex Fitness. All Rights Reserved.</p>
+	<p>Contact us: <a href="mailto:info@apexfitness.com">info@apexfitness.com</a></p>
+	<p>Phone: <a href="tel:7184821742">(718) 482-1742</a></p>
+	<p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></p>
+	<p><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></p>
+	
+
+</footer>
+	
+</body>
+
+</html>
