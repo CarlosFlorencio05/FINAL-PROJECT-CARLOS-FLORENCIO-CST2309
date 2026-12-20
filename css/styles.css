@@ -424,3 +424,8 @@ button:hover {
 
    
 }
+/* Keeps radio buttons and their labels on the same line */
+input[type="radio"] + label {
+    display: inline;
+    margin-right: 15px;
+}
